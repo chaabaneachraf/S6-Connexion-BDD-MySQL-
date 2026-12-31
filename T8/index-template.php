@@ -61,7 +61,7 @@
                 <h2>Explorer par thème</h2>
                 <div class="liste-filtres">
                     <a href="public-index.html" class="pilule-filtre actif">Tous les articles</a>
-                    <?php foreach( $Categories as $cat) :?>
+                    <?php foreach( $categories as $cat) :?>
                     <a href= "Categories.php?id <?=$cat['id'] ?>"  class="pilule-filtre"> <?= htmlspecialchars($cat['libelle'])  ?></a>
                     <?php endforeach ;?>
                 </div>
